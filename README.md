@@ -47,4 +47,6 @@ Personas are fictional and are hypotheses for design. Wireframes are low fidelit
 
 ## License
 
-Copyright 2026 Daniel Rodas. Licensed under [Creative Commons Attribution 4.0 International](LICENSE) (CC BY 4.0): you may share and adapt this material, including commercially, as long as you give credit. The license covers these documents only, not the Sirena name or brand.
+Copyright 2026 Daniel Rodas. Licensed under [Creative Commons Attribution 4.0 International](LICENSE) (CC BY 4.0): you may share and adapt this material, including commercially, as long as you give credit.
+
+**Trademarks.** Sirena and SiriStream are working brand names (the final brand is not yet decided). They, the sirena.co.kr domain and any related logos are trademarks of their owner and are not covered by this license.
