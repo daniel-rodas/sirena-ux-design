@@ -44,3 +44,7 @@
 | 30 | 검색 | SE1, SE2, SE3 | [en/search.pdf](en/search.pdf) | [ko/search.pdf](ko/search.pdf) |
 | 31 | 교육판 (에듀 사이트) | ED1, ED2, ED3 | [en/edu-edition.pdf](en/edu-edition.pdf) | [ko/edu-edition.pdf](ko/edu-edition.pdf) |
 | 32 | 운영자 | O1, O2, O3 | [en/operator.pdf](en/operator.pdf) | [ko/operator.pdf](ko/operator.pdf) |
+
+## 라이선스
+
+Copyright 2026 Daniel Rodas. [크리에이티브 커먼즈 저작자표시 4.0 국제](LICENSE) (CC BY 4.0) 라이선스를 따릅니다: 출처를 밝히면 상업적 이용을 포함해 자유롭게 공유하고 변경할 수 있습니다. 라이선스는 이 문서에만 적용되며, Sirena 이름이나 브랜드에는 적용되지 않습니다.
