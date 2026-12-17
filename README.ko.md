@@ -45,6 +45,7 @@
 | 31 | 교육판 (에듀 사이트) | ED1, ED2, ED3 | [en/edu-edition.pdf](en/edu-edition.pdf) | [ko/edu-edition.pdf](ko/edu-edition.pdf) |
 | 32 | 운영자 | O1, O2, O3 | [en/operator.pdf](en/operator.pdf) | [ko/operator.pdf](ko/operator.pdf) |
 | 33 | 음악과 저작권 | MU1, MU2, MU3, MU4 | [en/music.pdf](en/music.pdf) | [ko/music.pdf](ko/music.pdf) |
+| 34 | 이모지와 이모트 | EM1, EM2, EM3, EM4 | [en/emoji.pdf](en/emoji.pdf) | [ko/emoji.pdf](ko/emoji.pdf) |
 
 ## 라이선스
 
