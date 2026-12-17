@@ -44,6 +44,7 @@ Personas are fictional and are hypotheses for design. Wireframes are low fidelit
 | 30 | Search | SE1, SE2, SE3 | [en/search.pdf](en/search.pdf) | [ko/search.pdf](ko/search.pdf) |
 | 31 | Education edition (edu site) | ED1, ED2, ED3 | [en/edu-edition.pdf](en/edu-edition.pdf) | [ko/edu-edition.pdf](ko/edu-edition.pdf) |
 | 32 | Operator | O1, O2, O3 | [en/operator.pdf](en/operator.pdf) | [ko/operator.pdf](ko/operator.pdf) |
+| 33 | Music and copyright | MU1, MU2, MU3, MU4 | [en/music.pdf](en/music.pdf) | [ko/music.pdf](ko/music.pdf) |
 
 ## License
 

@@ -44,6 +44,7 @@
 | 30 | 검색 | SE1, SE2, SE3 | [en/search.pdf](en/search.pdf) | [ko/search.pdf](ko/search.pdf) |
 | 31 | 교육판 (에듀 사이트) | ED1, ED2, ED3 | [en/edu-edition.pdf](en/edu-edition.pdf) | [ko/edu-edition.pdf](ko/edu-edition.pdf) |
 | 32 | 운영자 | O1, O2, O3 | [en/operator.pdf](en/operator.pdf) | [ko/operator.pdf](ko/operator.pdf) |
+| 33 | 음악과 저작권 | MU1, MU2, MU3, MU4 | [en/music.pdf](en/music.pdf) | [ko/music.pdf](ko/music.pdf) |
 
 ## 라이선스
 
