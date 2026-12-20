@@ -28,13 +28,13 @@
 | 14 | 교육 프로그램 | E1, E2, E3 | [en/education.pdf](en/education.pdf) | [ko/education.pdf](ko/education.pdf) |
 | 15 | 조개: 구매와 선물 | H1, H2, H3 | [en/shells-gifting.pdf](en/shells-gifting.pdf) | [ko/shells-gifting.pdf](ko/shells-gifting.pdf) |
 | 16 | 리액션과 수행 | J1, J2, J3 | [en/shells-reactions.pdf](en/shells-reactions.pdf) | [ko/shells-reactions.pdf](ko/shells-reactions.pdf) |
-| 17 | 수익과 정산 | Q1, Q2, Q3 | [en/shells-earnings.pdf](en/shells-earnings.pdf) | [ko/shells-earnings.pdf](ko/shells-earnings.pdf) |
+| 17 | 수익과 정산 | Q1, Q2, Q3, Q4, Q5 | [en/shells-earnings.pdf](en/shells-earnings.pdf) | [ko/shells-earnings.pdf](ko/shells-earnings.pdf) |
 | 18 | 플랫폼 간 선물 | X1, X2, X3 | [en/cross-platform-gifts.pdf](en/cross-platform-gifts.pdf) | [ko/cross-platform-gifts.pdf](ko/cross-platform-gifts.pdf) |
 | 19 | 녹화와 공개 범위 | D1, D2, D3 | [en/recordings.pdf](en/recordings.pdf) | [ko/recordings.pdf](ko/recordings.pdf) |
 | 20 | 게시판 | N1, N2, N3 | [en/boards.pdf](en/boards.pdf) | [ko/boards.pdf](ko/boards.pdf) |
 | 21 | 첫 방송 | W1, W2, W3 | [en/first-stream.pdf](en/first-stream.pdf) | [ko/first-stream.pdf](ko/first-stream.pdf) |
 | 22 | 개발자 API | K1, K2, K3 | [en/developer-api.pdf](en/developer-api.pdf) | [ko/developer-api.pdf](ko/developer-api.pdf) |
-| 23 | 방 등급 | Y1, Y2, Y3 | [en/room-ratings.pdf](en/room-ratings.pdf) | [ko/room-ratings.pdf](ko/room-ratings.pdf) |
+| 23 | 방 등급 | Y1, Y2, Y3, Y4 | [en/room-ratings.pdf](en/room-ratings.pdf) | [ko/room-ratings.pdf](ko/room-ratings.pdf) |
 | 24 | 알림 | I1, I2, I3 | [en/notifications.pdf](en/notifications.pdf) | [ko/notifications.pdf](ko/notifications.pdf) |
 | 25 | 멤버십 | Z1, Z2, Z3 | [en/memberships.pdf](en/memberships.pdf) | [ko/memberships.pdf](ko/memberships.pdf) |
 | 26 | 스트리머 분석 | AN1, AN2, AN3 | [en/analytics.pdf](en/analytics.pdf) | [ko/analytics.pdf](ko/analytics.pdf) |
@@ -46,6 +46,8 @@
 | 32 | 운영자 | O1, O2, O3 | [en/operator.pdf](en/operator.pdf) | [ko/operator.pdf](ko/operator.pdf) |
 | 33 | 음악과 저작권 | MU1, MU2, MU3, MU4 | [en/music.pdf](en/music.pdf) | [ko/music.pdf](ko/music.pdf) |
 | 34 | 이모지와 이모트 | EM1, EM2, EM3, EM4 | [en/emoji.pdf](en/emoji.pdf) | [ko/emoji.pdf](ko/emoji.pdf) |
+| 35 | 방 환경 | RE1, RE2, RE3, RE4, RE5 | [en/room-environments.pdf](en/room-environments.pdf) | [ko/room-environments.pdf](ko/room-environments.pdf) |
+| 36 | 보호 시청 | PR1, PR2, PR3, PR4 | [en/protected-viewing.pdf](en/protected-viewing.pdf) | [ko/protected-viewing.pdf](ko/protected-viewing.pdf) |
 
 ## 라이선스
 

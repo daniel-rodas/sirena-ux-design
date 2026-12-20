@@ -28,13 +28,13 @@ Personas are fictional and are hypotheses for design. Wireframes are low fidelit
 | 14 | Education programs | E1, E2, E3 | [en/education.pdf](en/education.pdf) | [ko/education.pdf](ko/education.pdf) |
 | 15 | Shells: buying and gifting | H1, H2, H3 | [en/shells-gifting.pdf](en/shells-gifting.pdf) | [ko/shells-gifting.pdf](ko/shells-gifting.pdf) |
 | 16 | Reactions and fulfilment | J1, J2, J3 | [en/shells-reactions.pdf](en/shells-reactions.pdf) | [ko/shells-reactions.pdf](ko/shells-reactions.pdf) |
-| 17 | Earnings and payouts | Q1, Q2, Q3 | [en/shells-earnings.pdf](en/shells-earnings.pdf) | [ko/shells-earnings.pdf](ko/shells-earnings.pdf) |
+| 17 | Earnings and payouts | Q1, Q2, Q3, Q4, Q5 | [en/shells-earnings.pdf](en/shells-earnings.pdf) | [ko/shells-earnings.pdf](ko/shells-earnings.pdf) |
 | 18 | Cross-platform gifts | X1, X2, X3 | [en/cross-platform-gifts.pdf](en/cross-platform-gifts.pdf) | [ko/cross-platform-gifts.pdf](ko/cross-platform-gifts.pdf) |
 | 19 | Recording and visibility | D1, D2, D3 | [en/recordings.pdf](en/recordings.pdf) | [ko/recordings.pdf](ko/recordings.pdf) |
 | 20 | Message boards | N1, N2, N3 | [en/boards.pdf](en/boards.pdf) | [ko/boards.pdf](ko/boards.pdf) |
 | 21 | First stream | W1, W2, W3 | [en/first-stream.pdf](en/first-stream.pdf) | [ko/first-stream.pdf](ko/first-stream.pdf) |
 | 22 | Developer API | K1, K2, K3 | [en/developer-api.pdf](en/developer-api.pdf) | [ko/developer-api.pdf](ko/developer-api.pdf) |
-| 23 | Room ratings | Y1, Y2, Y3 | [en/room-ratings.pdf](en/room-ratings.pdf) | [ko/room-ratings.pdf](ko/room-ratings.pdf) |
+| 23 | Room ratings | Y1, Y2, Y3, Y4 | [en/room-ratings.pdf](en/room-ratings.pdf) | [ko/room-ratings.pdf](ko/room-ratings.pdf) |
 | 24 | Notifications | I1, I2, I3 | [en/notifications.pdf](en/notifications.pdf) | [ko/notifications.pdf](ko/notifications.pdf) |
 | 25 | Memberships | Z1, Z2, Z3 | [en/memberships.pdf](en/memberships.pdf) | [ko/memberships.pdf](ko/memberships.pdf) |
 | 26 | Streamer analytics | AN1, AN2, AN3 | [en/analytics.pdf](en/analytics.pdf) | [ko/analytics.pdf](ko/analytics.pdf) |
@@ -46,6 +46,8 @@ Personas are fictional and are hypotheses for design. Wireframes are low fidelit
 | 32 | Operator | O1, O2, O3 | [en/operator.pdf](en/operator.pdf) | [ko/operator.pdf](ko/operator.pdf) |
 | 33 | Music and copyright | MU1, MU2, MU3, MU4 | [en/music.pdf](en/music.pdf) | [ko/music.pdf](ko/music.pdf) |
 | 34 | Emoji and emotes | EM1, EM2, EM3, EM4 | [en/emoji.pdf](en/emoji.pdf) | [ko/emoji.pdf](ko/emoji.pdf) |
+| 35 | Room environments | RE1, RE2, RE3, RE4, RE5 | [en/room-environments.pdf](en/room-environments.pdf) | [ko/room-environments.pdf](ko/room-environments.pdf) |
+| 36 | Protected viewing | PR1, PR2, PR3, PR4 | [en/protected-viewing.pdf](en/protected-viewing.pdf) | [ko/protected-viewing.pdf](ko/protected-viewing.pdf) |
 
 ## License
 
