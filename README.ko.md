@@ -47,7 +47,7 @@
 | 33 | 음악과 저작권 | MU1, MU2, MU3, MU4 | [en/music.pdf](en/music.pdf) | [ko/music.pdf](ko/music.pdf) |
 | 34 | 이모지와 이모트 | EM1, EM2, EM3, EM4 | [en/emoji.pdf](en/emoji.pdf) | [ko/emoji.pdf](ko/emoji.pdf) |
 | 35 | 방 환경 | RE1, RE2, RE3, RE4, RE5 | [en/room-environments.pdf](en/room-environments.pdf) | [ko/room-environments.pdf](ko/room-environments.pdf) |
-| 36 | 보호 시청 | PR1, PR2, PR3, PR4 | [en/protected-viewing.pdf](en/protected-viewing.pdf) | [ko/protected-viewing.pdf](ko/protected-viewing.pdf) |
+| 36 | 보호 시청 | PR1, PR2, PR3, PR4, PR5, PR6 | [en/protected-viewing.pdf](en/protected-viewing.pdf) | [ko/protected-viewing.pdf](ko/protected-viewing.pdf) |
 
 ## 라이선스
 

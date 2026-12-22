@@ -47,7 +47,7 @@ Personas are fictional and are hypotheses for design. Wireframes are low fidelit
 | 33 | Music and copyright | MU1, MU2, MU3, MU4 | [en/music.pdf](en/music.pdf) | [ko/music.pdf](ko/music.pdf) |
 | 34 | Emoji and emotes | EM1, EM2, EM3, EM4 | [en/emoji.pdf](en/emoji.pdf) | [ko/emoji.pdf](ko/emoji.pdf) |
 | 35 | Room environments | RE1, RE2, RE3, RE4, RE5 | [en/room-environments.pdf](en/room-environments.pdf) | [ko/room-environments.pdf](ko/room-environments.pdf) |
-| 36 | Protected viewing | PR1, PR2, PR3, PR4 | [en/protected-viewing.pdf](en/protected-viewing.pdf) | [ko/protected-viewing.pdf](ko/protected-viewing.pdf) |
+| 36 | Protected viewing | PR1, PR2, PR3, PR4, PR5, PR6 | [en/protected-viewing.pdf](en/protected-viewing.pdf) | [ko/protected-viewing.pdf](ko/protected-viewing.pdf) |
 
 ## License
 
